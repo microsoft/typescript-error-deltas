@@ -50,13 +50,14 @@ parameters:
   - name: MACHINE_COUNT
     displayName: Machine Count
     type: number
-    default: 16
+    default: 24
     values:
     - 1
     - 2
     - 4
     - 8
     - 16
+    - 24
   - name: ENTRYPOINT
     displayName: TypeScript entrypoint
     type: string
